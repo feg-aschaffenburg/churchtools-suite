@@ -1,4 +1,10 @@
-# ChurchTools Integration Suite
+> ⚠️ **Dieses Repository wird nicht mehr weiterentwickelt.**
+>
+> Nachfolger: **[Oikode ChurchTools Integration Suite](https://github.com/Oikode/oikode-ct-suite)** —
+> alle Funktionen weitergepflegt, Updates über GitHub-Releases.
+> 📖 [Migrationsanleitung](https://oikode.de/churchtoolsintegration/doku/migration/)
+
+---# ChurchTools Integration Suite
 
 Repository fuer das WordPress-Hauptplugin ChurchTools Integration Suite. Die Addons werden in eigenen Repositories entwickelt und veroeffentlicht.
 
