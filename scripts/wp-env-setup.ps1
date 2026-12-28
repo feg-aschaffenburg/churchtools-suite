@@ -1,4 +1,4 @@
-# wp-env setup & verification for plugin.feg-aschaffenburg.de
+﻿# wp-env setup & verification for plugin.feg-aschaffenburg.de
 # Run in PowerShell: .\scripts\wp-env-setup.ps1
 
 $ErrorActionPreference = "Continue"

@@ -1,4 +1,4 @@
-# ChurchTools Suite — Git-Repo, Commit, Push, ZIPs, GitHub-Release
+﻿# ChurchTools Suite — Git-Repo, Commit, Push, ZIPs, GitHub-Release
 #
 # Git-Repo anlegen (einmalig):
 #   .\scripts\init-git-repo.ps1
