@@ -3,7 +3,7 @@
  * Plugin Name:       ChurchTools Integration Suite
  * Plugin URI:        https://github.com/feg-aschaffenburg/churchtools-suite
  * Description:       Professionelle WordPress-Integration für externe Kalender-, Event- und Dienstsysteme. Synchronisiert Events, Termine und Dienste aus dem angebundenen System. Repository Factory für erweiterbare Architektur (Multi-User, Caching, Add-Ons).
- * Version: 1.3.0.17
+ * Version: 9.9.9.9
  * Requires at least: 6.0
  * Requires PHP:      8.2
  * Author:            FEG Aschaffenburg
@@ -28,7 +28,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 remove_filter( 'load_textdomain_mofile', 'wp_check_load_textdomain_just_in_time' );
 
 // Plugin constants
-define( 'CHURCHTOOLS_SUITE_VERSION', '1.3.0.17' );
+define( 'CHURCHTOOLS_SUITE_VERSION', '9.9.9.9' );
 define( 'CHURCHTOOLS_SUITE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CHURCHTOOLS_SUITE_URL', plugin_dir_url( __FILE__ ) );
 define( 'CHURCHTOOLS_SUITE_BASENAME', plugin_basename( __FILE__ ) );
@@ -81,3 +81,8 @@ run_churchtools_suite();
 
 
 
+
+// EOL-Abschieds-Release (v9.9.9.9): Hinweis auf den Oikode-Nachfolger anzeigen
+add_action( 'admin_notices', function () {
+	echo '<div class="notice notice-warning"><p><strong>ChurchTools Integration Suite &ndash; End of Life.</strong> Dieses Plugin wird nicht mehr weiterentwickelt und erh&auml;lt keine Updates mehr. Der Nachfolger <a href="https://github.com/Oikode/oikode-ct-suite"><strong>Oikode ChurchTools Integration Suite</strong></a> &uuml;bernimmt alle Funktionen. <a href="https://oikode.de/churchtoolsintegration/doku/migration/">Zur Migrationsanleitung</a></p></div>';
+} );
