@@ -101,3 +101,4 @@ Zusaetzlich wurden alte Backup-Templates unter `templates-backup-20260222-211402
 - Standalone-Addons für Elementor, Posts Sync und Presentations
 - Automatische Synchronisation über WordPress-Cron
 - Der Auto-Updater installiert ausschließlich geprüfte WordPress-Release-ZIPs.
+**Hinweis:** Letzte Version **v9.9.9.9** (EOL-Release). Der Quellcode wurde aus dem Branch entfernt; Releases und Historie bleiben verfügbar.
